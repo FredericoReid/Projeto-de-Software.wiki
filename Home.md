@@ -2,7 +2,7 @@ Integrantes: Frederico Reid (31939971) e Pedro Lopes 31939155
 
 Sistema Pizza Express
 
-Nosso projeto aqui sendo descrito tem como objetivo mapear e desenvolver um sistema para uma franquia chamada Pizza Express. A marca assim como várias outras passa por dificuldades como a demora na entrega do pedido e solução de problemas como por exemplo um pedido errado, clientes descontentes com o pedido, imprevistos e etc.
+Nosso projeto a ser descrito aqui tem como objetivo mapear e desenvolver um sistema para uma franquia chamada Pizza Express. A marca assim como várias outras passa por dificuldades como a demora na entrega do pedido e solução de problemas como por exemplo um pedido errado, clientes descontentes com o pedido, imprevistos e etc.
 
 Com isso, a idéia chave aqui é ter uma central de recebimento de pedidos e várias lojas que acatam os comandos para fazer as pizzas e assim agilizar o processo de entrega.
 
