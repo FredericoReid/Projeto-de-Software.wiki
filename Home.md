@@ -1,4 +1,4 @@
-Integrantes: Frederico Reid (31939971) e Pedro Lopes 31939155 
+Integrantes: Frederico Reid (31939971) e Pedro Lopes (31939155) 
 
 Sistema Pizza Express
 
