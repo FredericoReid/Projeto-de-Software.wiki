@@ -1,3 +1,5 @@
+Desenvolvido Por Pedro Freitas Lopes
+
 A segunda Parte do desenvolvimento de caso de uso, foi desenvolver um caso de uso próprio para a Entrega.
 
 A entrega da Pizza Delivery consiste em atos básicos que tem como maior ator o motoboy que é responsável por maior parte dos atos, de forma geral: Receber chamado da pizzaria, pegar a pizza , entregar ao cliente e receber o pagamento.
