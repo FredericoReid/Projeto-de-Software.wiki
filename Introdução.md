@@ -13,7 +13,6 @@ Temos também o processo de solução de problemas, que se resume em rastrear o 
 O sistema é complexo pois integra muitos procedimentos desde a encomenda à realização da entrega. Então usamos o modelo mais coerente conforme a imagem na a url: 
 https://blog.iprocess.com.br/wp-content/uploads/2018/02/processo_pizza_com_pools_lanes-1.png
 
-A segunda fase do projeto consiste na detalhação dos seguintes passos: Realização, entrega e acompanhamento do pedido; separando cada passo em um documento explicativo das funções dos autores e do sistema.
-
+A segunda fase do projeto consiste em fazer um diagrama de caso de uso com base nas análises feitas.
 
 
