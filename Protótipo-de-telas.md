@@ -1,6 +1,6 @@
 Esta etapa abordamos já o conceito visual de nosso projeto uma vez que nosso sistema precisa de uma interface de interação.
 
-Com isso projetamos o três telas mais importantes de nosso projeto a fim de servir como base aos futuros passos da criação da pizza express. 
+Com isso projetamos as três telas mais importantes de nosso projeto inicial, a fim de servir como base aos futuros passos da criação da pizza express. 
 
 A primeira [tela](https://imgur.com/a/VxIEm2o) representa o cardápio, onde o ator seleciona sua comida e a mesma é agrupada em um "carrinho" para facilitar a compra
 
