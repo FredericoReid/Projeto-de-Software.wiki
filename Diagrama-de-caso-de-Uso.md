@@ -14,4 +14,4 @@ O Pizzaiolo tem a função de preparar o pedido e de entregar ao motoboy.
 
 O motoboy tem a função de entregar o pedido e receber o pagamento do cliente.
 
-A etapa que sucede está é a criação de
+A etapa que sucede está é a detalhação mais afundo dos passos: realizar pedido, entregar pedido e acompanhar pedido.
