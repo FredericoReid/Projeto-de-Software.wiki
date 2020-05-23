@@ -2,7 +2,7 @@ A terceira fase do projeto como um todo consistiu na implementação de um diagr
 
 Começamos esta etapa pontuando e colocando todos as possíveis classes do sistema, considerando todos substantivos que poderiam haver no problema e no nosso próprio caso de uso, após isto tiramos as classes não relevantes e redundantes e sobraram apenas as essenciais para o funcionamento do sistema.
 
-Para a fase de protótipo do projeto definimos o seguinte diagrama como o mais correto: [Diagrama de Classes](https://imgur.com/a/nH2YV4I) e também elaboramos um dicionario explicando cada classes individualmente,sendo Pedido a principal.:
+Para a fase de protótipo do projeto definimos o seguinte diagrama como o mais correto: [Diagrama de Classes](https://imgur.com/a/sLf87ZX) e também elaboramos um dicionario explicando cada classes individualmente,sendo Pedido a principal.:
 
 Endereço - A classe endereço possui todas informações relevantes em relação à onde o cliente
 quer receber seu pedido. Há 3 atributos nela: Rua do tipo string, número do tipo int e
