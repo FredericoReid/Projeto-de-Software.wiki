@@ -1,4 +1,4 @@
-A terceira fase do projeto como um todo consistiu na implementação de um diagrama de classes, com base em tudo que vimos e fizemos nas demais etapas.
+A terceira fase do projeto como um todo consistiu na implementação de um diagrama de classes, com base em tudo que vimos e fizemos nas etapas anteriores.
 
 Começamos esta etapa pontuando e colocando todos as possíveis classes do sistema, considerando todos substantivos que poderiam haver no problema e no nosso próprio caso de uso, após isto tiramos as classes não relevantes e redundantes e sobraram apenas as essenciais para o funcionamento do sistema.
 
