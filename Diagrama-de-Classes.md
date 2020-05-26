@@ -13,18 +13,15 @@ que é do tipo int.
 
 Franquia - A classe Franquia possuia apenas 1 atributo, mas é muito necessária para saber por qual loja o pedido irá sair, seu atributo é GerenciaPedido do tipo boolean
 
-Motoboy – A classe possui 2 atributos e é responsável pela entrega do pedido: O primeiro
+Entregador – A classe possui 2 atributos e é responsável pela entrega do pedido: O primeiro
 atributo é o Nome que é do tipo string e o outro atributo é Placa do tipo string.
 
-Atendente - A classe possui 2 atributos e é responsável pelos atendimentos via celular e
-acompanhamento do pedido: O primeiro atributo é o Nome que é do tipo string e o outro
+Usuário - A classe possui 2 atributos e é responsável pelos atendimentos via telefone (pela atendente) e
+acompanhamento do pedido (que pode ser feito tanto pela atendente quanto pelo usuário): O primeiro atributo é o Nome que é do tipo string e o outro
 atributo é Telefone do tipo int.
 
-Itens - A classe possui 4 atributos: Produto do tipo string e Quantidade do tipo int, Tamanho do
+Item - A classe possui 4 atributos: Produto do tipo string e Quantidade do tipo int, Tamanho do
 tipo string e Sabores também do tipo string.
-
-Pizzaiolo - A classe é responsável pela fabricação do pedido, possui 1 atributo e 1 ação: Nome
-do tipo string e PrepararPedido do tipo boolean.
 
 Categoria - A Classe categoria é a responsável por dizer se o que esta sendo selecionado é
 sobremesa, bebida ou pizza , ela possui apenas 1 atributo, que é o Tipo do tipo string.
