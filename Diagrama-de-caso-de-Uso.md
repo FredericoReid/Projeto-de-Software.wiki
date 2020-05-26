@@ -10,8 +10,6 @@ A franquia tem a função de ser acionada a mais próxima quando o usuário real
 
 O gerente tem a função de cuidar da parte administrativa do negocio, ele cadastra produtos novos, realiza a manutenção da franquia e do cardápio.
 
-O Pizzaiolo tem a função de preparar o pedido e de entregar ao motoboy.
-
-O motoboy tem a função de entregar o pedido e receber o pagamento do cliente.
+O Entregador tem a função de entregar o pedido e receber o pagamento do cliente.
 
 A etapa que sucede está é a detalhação mais afundo dos passos: realizar pedido, entregar pedido e acompanhar pedido.
