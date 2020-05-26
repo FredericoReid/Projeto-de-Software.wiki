@@ -12,4 +12,4 @@ O gerente tem a função de cuidar da parte administrativa do negocio, ele cadas
 
 O Entregador tem a função de entregar o pedido e receber o pagamento do cliente.
 
-A etapa que sucede está é a detalhação mais afundo dos passos: realizar pedido, entregar pedido e acompanhar pedido.
+A etapa que sucede (Diagrama de classes) está é a detalhação mais profunda dos passos: realizar pedido, entregar pedido e acompanhar pedido.
