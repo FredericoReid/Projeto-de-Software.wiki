@@ -1,6 +1,6 @@
 A segunda parte do projeto, após as analises iniciais se tratava de fazer um diagrama de caso de uso da Pizza Delivery implementando seus atores principais dentro do cenário e suas respectivas funções para que o cenário ocorresse como era esperado. 
 
-Primeiramente, selecionamos todos os possíveis candidatos a atores e funções dentro do sistema, e após diversas mudanças e melhorias para tirar redundâncias e deixar menos decomposto seguimos no seguinte diagrama: [Diagrama de Caso de Uso Pizza Delivery](https://imgur.com/a/FlsiRSW).
+Primeiramente, selecionamos todos os possíveis candidatos a atores e funções dentro do sistema, e após diversas mudanças e melhorias para tirar redundâncias e deixar menos decomposto seguimos no seguinte diagrama: [Diagrama de Caso de Uso Pizza Delivery](https://imgur.com/a/3STYcxW).
  
 O diagrama acima possui um dicionário com explicações básicas e objetivas de cada ator dentro do sistema para que o cenário ocorra: 
 
