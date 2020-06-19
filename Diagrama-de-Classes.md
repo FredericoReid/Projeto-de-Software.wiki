@@ -6,29 +6,26 @@ Para a fase de protótipo do projeto definimos o seguinte diagrama como o mais c
 
 Endereço - A classe endereço possui todas informações relevantes em relação à onde o cliente
 quer receber seu pedido. Há 3 atributos nela: Rua do tipo string, número do tipo int e
-complemento do tipo string
+complemento do tipo string. Ela é atribuída diretamente à usuário e à pedido, permitindo assim que seja especificado corretamente quantos endereços são possíveis.
 
-Cliente – A classe Cliente possui 2 atributos: Endereço que é Arraylist de endereço e telefone
-que é do tipo int.
+Usuário – A classe Usuário possui 3 atributos: Endereço que é Array list de endereço, telefone
+que é do tipo int e Nome do tipo String. Esta classe engloba os atendimentos via telefone (pela atendente) e
+acompanhamento do pedido (que pode ser feito tanto pela atendente quanto pelo usuário)
 
-Franquia - A classe Franquia possuia apenas 1 atributo, mas é muito necessária para saber por qual loja o pedido irá sair, seu atributo é GerenciaPedido do tipo boolean
+Franquia - A classe Franquia possuía apenas 2 atributo, mas é muito necessária para saber por qual loja o pedido irá sair, seu atributo é GerenciaPedido do tipo boolean, e também tem a função de rastrear o pedido para acesso simultâneo do usuário.
 
 Entregador – A classe possui 2 atributos e é responsável pela entrega do pedido: O primeiro
-atributo é o Nome que é do tipo string e o outro atributo é Placa do tipo string.
+atributo é o Nome que é do tipo string e o outro atributo é CPF do tipo Int.
 
-Usuário - A classe possui 2 atributos e é responsável pelos atendimentos via telefone (pela atendente) e
-acompanhamento do pedido (que pode ser feito tanto pela atendente quanto pelo usuário): O primeiro atributo é o Nome que é do tipo string e o outro
-atributo é Telefone do tipo int.
-
-Item - A classe possui 4 atributos: Produto do tipo string e Quantidade do tipo int, Tamanho do
-tipo string e Sabores também do tipo string.
+Item - A classe possui 5 atributos: Produto do tipo string e Quantidade do tipo int, Tamanho do
+tipo string, Sabores também do tipo string e numero de sabores (servindo como apoio ao escolher os sabores de uma mesma pizza) do tipo Int.
 
 Categoria - A Classe categoria é a responsável por dizer se o que esta sendo selecionado é
-sobremesa, bebida ou pizza , ela possui apenas 1 atributo, que é o Tipo do tipo string.
+sobremesa, bebida ou pizza , ela possui apenas 1 atributo, que é o Tipo do tipo string. É importante lembrar que esta classe não existe sem o apoio da Classe Item, desta forma, ela é ligada por meio de uma composição.
 
-Pedido – Esta classe por ser a mais importante possui um total de 11 atributos, é a classe que
+Pedido – Esta classe por ser a mais importante possui um total de 9 atributos, é a classe que
 compõe todas as especificações sobre o pedido realizado pelo cliente: Cliente do tipo string,
 Código do tipo int, status do tipo string, FormPagamento do tipo string, Motoboy do tipo
-string, Atendente do tipo string, Endereço do tipo string, preço do tipo double, Produto que é
-um Arraylist de Itens, NotaFiscal do tipo string e Sabor do tipo string.
+string, Atendente do tipo string, preço do tipo double, Produto que é
+um Arraylist de Itens e NotaFiscal do tipo string.
 
