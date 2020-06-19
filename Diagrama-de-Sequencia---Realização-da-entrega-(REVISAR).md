@@ -1,3 +1,0 @@
-Nesta parte do projeto separamos as tarefas para termos visões diferentes de uma mesma parte de desenvolvimento.
-Aqui fizemos um outro diagrama com base em nosso Caso de Uso, de forma que possamos traduzir apenas as ações de usuário e sistema de uma forma mais detalhada e objetiva.
-Nesta [imagem](https://imgur.com/a/inTcjJM) á possível ver as principais ações e "reações" de usuário e sistema, desde a parte inicial (escolha do pedido) ao final (realização do pedido)
