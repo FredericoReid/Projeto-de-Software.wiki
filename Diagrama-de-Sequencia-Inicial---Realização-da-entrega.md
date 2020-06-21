@@ -5,14 +5,17 @@ O diagrama tem o objetivo de traduzir apenas as ações de usuário e sistema de
 Obs: Por ser o diagrama inicial, todos os tópicos estão sujeitos à edição
 
 1: Entregador confirma sua disposição para realização do pedido
+
 2: Sistema retorna informações de pedido
 
 7: Entregador aceita e confirma pedido à fronteira
+
 8: Sistema informa informações complementares de pedido
 
 10: Entregador inicia a realização da entrega e passa essa informação à fronteira
 
 13: Entregador solicita pagamento à fronteira
+
 14: Sistema retorna forma de pagamento
 
 19: Entregador confirma pagamento 
