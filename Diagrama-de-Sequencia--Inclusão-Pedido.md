@@ -7,13 +7,23 @@ Segue meu diagrama inicial [Diagrama de Sequencia](https://imgur.com/a/AR1MWGW)
 Nesta parte do diagrama temos os estímulos do Usuário para Fronteira, podemos fazer uma pequena descriçao do que ocorrer no sistema a partir disto:
 
 1: O Usuário solicita a verificação de cardápio
+
 2: O Sistema Devolve o Cardápio com os produtos disponíveis para o Usuário.
+
 7: O Usuário adiciona o item desejado ao carrinho
+
 8: O sistema reserva os itens para o Usuário no carrinho
+
 11: O Usuário realiza o login antes de realizar o pagamento
+
 12: O sistema devolve o Acesso Concedido ao Usuário
+
 21: O Usuário realiza o pagamento
+
 22: O sistema devolve confirmação de pagamento 
+
 25: O Usuário finaliza o Pedido
+
 26: O sistema retorna que a preparação do pedido iniciou
+
 
